@@ -116,6 +116,21 @@ The project provided practical experience with:
 - Add architecture diagrams and implementation screenshots.
 - Explore infrastructure automation using Terraform.
 
+## Troubleshooting and Challenges
+
+During implementation, I encountered and investigated the following issues:
+
+- **EC2 Instance Connect:** Browser-based SSH access to VPC-1 failed because of subnet and connection-access limitations.
+- **SSH Authentication:** SSH port 22 was reachable from VPC-2, but login was denied due to missing SSH authentication credentials.
+- **Network Connectivity:** Configured the required ICMP security group rule and verified private connectivity using ping.
+- **Validation:** Successfully received 4 out of 4 ICMP packets from VPC-1, with 0% packet loss.
+
+## Future Improvements
+
+- Verify reverse-direction connectivity from VPC-1 to VPC-2.
+- Configure reliable access using AWS Systems Manager.
+- Explore infrastructure automation using Terraform.
+
 ## Conclusion
 
 This project demonstrates the practical implementation of AWS VPC Peering and private communication between resources deployed in separate VPCs. It strengthened my understanding of cloud networking, routing, security groups, and troubleshooting.
