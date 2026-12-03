@@ -63,6 +63,9 @@ Route Table ID: `rtb-04489977628f6549f`
 Route Table ID: `rtb-058780561bf17b470`
 
 ## Connectivity Testing
+### Successful Connectivity Test
+
+![VPC-2 to VPC-1 Ping Test](vpc2-to-vpc1-connectivity-test.png)
 
 The private connectivity test was performed from the VPC 2 EC2 instance to the VPC 1 EC2 instance.
 
