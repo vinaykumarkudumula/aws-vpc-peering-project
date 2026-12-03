@@ -61,6 +61,8 @@ Route Table: `rtb-058780561bf17b470`
 
 ## Connectivity Testing
 
+![VPC-2 to VPC-1 Connectivity Test](vpc2-to-vpc1-connectivity-test.png)
+
 ### VPC-2 to VPC-1
 
 Executed from the VPC-2 EC2 instance:
@@ -76,8 +78,6 @@ ping -c 4 10.0.1.212
 4 received
 0% packet loss
 ```
-
-![VPC-2 to VPC-1 Connectivity Test](vpc2-to-vpc1-connectivity-test.png)
 
 ### SSH Port Connectivity
 
