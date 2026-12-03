@@ -119,5 +119,22 @@ The project provided practical experience with:
 ## Conclusion
 
 This project demonstrates the practical implementation of AWS VPC Peering and private communication between resources deployed in separate VPCs. It strengthened my understanding of cloud networking, routing, security groups, and troubleshooting.
+## Skills Demonstrated
+
+- **Cloud Platform:** Amazon Web Services (AWS)
+- **Networking:** VPC, Subnets, VPC Peering, CIDR Blocks
+- **Compute:** Amazon EC2, Linux (Amazon Linux 2023)
+- **Network Configuration:** Route Tables, Internet Gateway
+- **Security:** Security Groups, SSH, ICMP
+- **Troubleshooting:** Ping Testing, SSH Port Connectivity Testing
+- **Documentation:** GitHub, Markdown
+
+## Key Learnings
+
+- Configuring communication between isolated AWS VPCs.
+- Establishing private network routes using VPC Peering.
+- Managing inbound traffic through security groups.
+- Troubleshooting network connectivity and SSH access.
+- Validating connectivity using Linux commands.
 
 **Project Status:** Core connectivity demonstrated; additional reverse-direction verification pending.
