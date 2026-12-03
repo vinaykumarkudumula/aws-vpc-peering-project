@@ -9,7 +9,7 @@ This project demonstrates how to establish private network communication between
 The objective is to enable EC2 instances in separate VPCs to communicate using their private IP addresses without routing their inter-VPC traffic through the public internet.
 
 ## Architecture
-![AWS VPC Peering Architecture](aws-vpc-peering-architecture.png)
+![AWS VPC Peering Architecture](AWS%20VPC%20Peering%20Architecture%20Infographic.png)
 
 Two VPCs were created with separate, non-overlapping CIDR blocks.
 
